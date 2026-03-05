@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Travel</string>
+    <string name="travel_title">Travel Around The World</string>
+    <string name="book_now">Book Now</string>
+</resources>
